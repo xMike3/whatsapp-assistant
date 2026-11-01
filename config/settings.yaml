@@ -1,0 +1,8 @@
+# Non-secret settings. Secrets live in .env (see .env.example).
+
+server:
+  host: 127.0.0.1   # the tunnel (cloudflared/ngrok) forwards to this address
+  port: 8000
+
+storage:
+  db_path: data/assistant.db   # relative to the project root; data/ is gitignored
